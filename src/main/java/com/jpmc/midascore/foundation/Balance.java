@@ -13,6 +13,11 @@ public class Balance {
         this.amount = amount;
     }
 
+    public Balance(Long userId, float balance) {
+        // Use the balance value for the amount
+        this.amount = balance;
+    }
+
     public float getAmount() {
         return amount;
     }
